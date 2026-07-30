@@ -1,0 +1,11 @@
+Customer,Product,Category,Quantity,Price,Date,Revenue
+Grace,Laptop,Electronics,1.0,62000.0,2026-04-04,62000.0
+William,Laptop,Electronics,1.0,61500.0,2026-12-03,61500.0
+Maria,Laptop,Electronics,1.0,61000.0,2026-07-05,61000.0
+Queen,Laptop,Electronics,1.0,60500.0,2026-09-07,60500.0
+Alice,Laptop,Electronics,1.0,60000.0,2026-01-10,60000.0
+Nancy,Phone,Electronics,2.0,26000.0,2026-07-18,52000.0
+Bob,Phone,Electronics,2.0,25000.0,2026-01-15,50000.0
+Kevin,Table,Furniture,2.0,19693.478260869564,2026-06-01,39386.95652173913
+Helen,Phone,Electronics,1.0,28000.0,2026-04-18,28000.0
+Tom,Phone,Electronics,1.0,25500.0,2026-10-28,25500.0

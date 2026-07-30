@@ -1,0 +1,10 @@
+2026-01-01 10:15:20 INFO Authentication User login successful
+2026-01-01 10:16:05 WARNING Database Connection is slow
+2026-01-01 10:17:30 ERROR Payment Payment failed
+2026-01-01 10:18:10 INFO Authentication Password updated
+2026-01-01 10:19:40 ERROR Database Database connection lost
+2026-01-01 10:20:15 WARNING Payment Payment response delayed
+2026-01-01 10:21:55 ERROR Authentication Invalid password
+2026-01-01 10:22:30 INFO Payment Payment completed
+2026-01-01 10:23:10 WARNING Authentication Multiple login attempts
+2026-01-01 10:24:50 ERROR Database Query timeout

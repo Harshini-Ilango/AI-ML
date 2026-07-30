@@ -1,0 +1,4 @@
+MNIST Digit Recognition Results
+---------------------------------
+Training Accuracy : 0.9361
+Testing Accuracy : 0.9179

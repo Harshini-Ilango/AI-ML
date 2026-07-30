@@ -1,0 +1,5 @@
+Business Insights
+-----------------
+Female passengers had higher survival chances.
+First-class passengers survived more often.
+Random Forest produced higher prediction accuracy.

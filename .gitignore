@@ -1,0 +1,28 @@
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# TensorFlow models
+*.keras
+*.h5
+
+# NumPy files
+*.npy
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Windows
+Thumbs.db
+
+# Ignore only large image datasets
+Module 1/Task 7/dataset/
+Module 1/Task 8/dataset/
+Module 1/Task 9/dataset/

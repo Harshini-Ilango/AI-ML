@@ -1,0 +1,4 @@
+Titanic Survival Prediction
+-----------------------------
+Logistic Regression Accuracy : 0.7989
+Random Forest Accuracy : 0.8268
